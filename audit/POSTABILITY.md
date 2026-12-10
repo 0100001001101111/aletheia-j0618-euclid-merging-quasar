@@ -1,0 +1,11 @@
+# Postability Verdict — `J0618−4841` (Gaia DR4 × Euclid DR1 Merging Quasar System)
+
+- **Date:** 2026-12-09
+- **Verdict:** **`POSTABLE_AS_CANDIDATE_DISCOVERY`** (Rule G19; requires Bo's explicit fire per Rules G18 & A19)
+- **Evidence Grade:** `E2 / R2` (independently verified from raw Euclid DR1 FITS spectra & VIS/NIR-H mosaics + live Gaia DR4 TAP by mutually independent Codex Astra + Claude Opus 5.5)
+- **Novelty Status:** `NOVEL` as a confirmed same-redshift (`z = 1.550–1.553`) physical pair / dual-quasar candidate (no prior publication found across SIMBAD, Milliquas v8, Dawes+23, Lemon+23, Chen+22, Gaia DR4 GravLens Table 4 `arXiv:2612.05683`, He+2026 `arXiv:2611.39459`, Cooper+2026 `arXiv:2611.38152`, or web search); previously catalogued only as a discarded Gaia FPR `Class C` ("contaminant", lens score `0.00`) multiplet (`DR3Gaia061847.472-484135.44`) and ungraded Gaia DR4 multiplet (`DR4Gaia061847.472-484135.45`).
+- **Claim Ceiling (Strict):**
+  - **Supported:** Real physical pair of galaxies at the same redshift `z = 1.550–1.553` (`~9.5` billion light-years away, `3.34"` = `~29 kpc` projected separation, `Δv ≈ 155–356 km/s`). Component B (`Gaia DR4 5553569735100383616`) is a secure broad-line Type-1 quasar (`Hα FWHM ~ 10,400 km/s`); Component A (`Gaia DR4 5553569735104017920`) is a genuine same-redshift emission-line source (`19σ` Hα, `4.3σ` `[O III]`, verified across both `RGS000` and `RGS180` grism orientations, killing slitless spillover `Δχ² = +187`) sitting in extended red H-band host/tidal light stretching toward B.
+  - **NOT yet proven:** Whether Component A hosts its own active supermassive black hole (a true broad-line "dual quasar") versus an intensely star-forming or Type-2 merging companion galaxy.
+- **Next Decisive Test:** ~30-minute spatially resolved slit or IFU near-infrared spectrum (e.g., VLT/X-shooter or KMOS covering `1.27–1.68 µm` along the A–B position angle).
+- **Receipts:** [CHIEF_ACCEPTANCE_J0618_MERGING_QUASAR_20261209.md](file:///data/adp/investigations/space_needle_fleet_2026-12-09/agent4_gaia_euclid_lenses/CHIEF_ACCEPTANCE_J0618_MERGING_QUASAR_20261209.md) · [CLAUDE_HOSTILE_AUDIT_J0618_DUAL_QSO.md](file:///data/adp/investigations/space_needle_fleet_2026-12-09/agent4_gaia_euclid_lenses/audit_j0618_claude/CLAUDE_HOSTILE_AUDIT_J0618_DUAL_QSO.md)
